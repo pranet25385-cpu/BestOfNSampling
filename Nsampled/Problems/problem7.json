@@ -1,0 +1,98 @@
+[
+    {
+        "sno":0,
+        "answer":"To determine the area of the shaded triangle, we first need to identify its base and height. From the problem statement, the base of the triangle is 10 cm and the height is also 10 cm. The formula for the area of a triangle is given by:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nSubstituting the values for the base and height, we get:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 10 \\, \\text{cm} \\]\n\nCalculating this, we have:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times 100 = 50 \\, \\text{square cm} \\]\n\nTherefore, the area of the shaded triangle is \\(\\boxed{50}\\).",
+        "finalanswer":"50",
+        "laststepreward":0.0456059873
+    },
+    {
+        "sno":1,
+        "answer":"To find the area of the shaded triangle, we need to determine its base and height. The problem provides us with two vertical lines that intersect at points \\( (0,0) \\) and \\( (10,0) \\), forming the left side of the triangle. These lines are parallel to the x-axis, so their distance between them is the height of the triangle along these bases.\n\nThe other line segment provided forms part of the base of the triangle. It starts at \\( (0,3) \\) and ends at \\( (2,3) \\). This means the length of this horizontal segment is 2 units. \n\nNext, we calculate the area of the triangle using the formula:\n\n\\[ \n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nHere, the base is 2 units and the height is 3 units. Plugging these values into the formula, we get:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 2 \\times 3 = 3 \\text{ square centimeters}\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{3}\n\\]",
+        "finalanswer":"3",
+        "laststepreward":0.1886651814
+    },
+    {
+        "sno":2,
+        "answer":"To find the area of the shaded triangle, we need to identify its base and height, then use the formula for the area of a triangle, which is:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nFrom the diagram, we can see that the base of the triangle is 10 cm and the height is 3 cm. Plugging these values into the formula, we get:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 = 15 \\, \\text{cm}^2\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1746856272
+    },
+    {
+        "sno":3,
+        "answer":"To find the area of the shaded triangle, we first need to determine the coordinates of its vertices on the coordinate plane. The given points are:\n\n- One vertex at \\((0,0)\\)\n- Another vertex at \\((10,0)\\) which lies along the x-axis\n- The third vertex is at \\((0,3)\\)\n\nThese points form a right triangle because one angle is \\(90^\\circ\\). The base of this triangle is along the x-axis from \\((0,0)\\) to \\((10,0)\\), so the base \\(b\\) is 10 cm. The height of the triangle is along the y-axis from \\((0,3)\\) to \\((0,0)\\), so the height \\(h\\) is 3 cm.\n\nThe formula for the area of a triangle is:\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nSubstituting the values of the base and height, we get:\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\times 3 = \\frac{1}{2} \\times 30 = 15 \\text{ cm}^2 \\]\n\nTherefore, the area of the shaded triangle is:\n\\[ \\boxed{15} \\]",
+        "finalanswer":"15",
+        "laststepreward":0.1987353563
+    },
+    {
+        "sno":4,
+        "answer":"To find the area of the shaded triangle, we first need to identify its base and height. The problem provides two vertical lines at \\( y = 1.5 \\) and \\( y = 3 \\) which intersect at points forming the top of the triangle. These lines are parallel to the x-axis, so their distance apart represents the height of the triangle.\n\nNext, observe that the bases of the triangle extend horizontally from left to right across the full width of the rectangle given, which is 10 cm. Hence, the base of the triangle spans this entire width.\n\nThe formula for the area of a triangle is:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{Base} \\times \\text{Height} \\]\n\nFrom the diagram, we can see:\n- The base of the triangle is 10 cm.\n- The height of the triangle is the difference between the points where these lines cross the actual boundary, i.e., from \\( y = 1.5 \\) to \\( y = 3 \\).\n\nThus,\n\\[ \\text{height} = 3 - 1.5 = 1.5 \\text{ cm} \\]\n\nNow substituting the values into the area formula:\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\text{ cm} \\times 1.5 \\text{ cm} \\]\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\times 1.5 \\]\n\\[ \\text{Area} = \\frac{1}{2} \\times 15 \\]\n\\[ \\text{Area} = 7.5 \\text{ cm}^2 \\]\n\nTherefore, the area of the shaded triangle is:\n\n\\[\n\\boxed{7.5}\n\\]",
+        "finalanswer":"7.5",
+        "laststepreward":0.3797984421
+    },
+    {
+        "sno":5,
+        "answer":"To determine the area of the shaded triangle in the given diagram, we need to identify its base and height. The base of the triangle is the horizontal distance between the points where the lines intersect the x-axis, which is 10 cm. The height of the triangle is the vertical distance between these same points where the lines intersect the y-axis, which is also 3 cm.\n\nThe formula for the area of a triangle is:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the values we have:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} = \\frac{1}{2} \\times 30 = 15 \\, \\text{cm}^2\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1348670125
+    },
+    {
+        "sno":6,
+        "answer":"To determine the area of the shaded triangle, we first identify its base and height. The problem provides dimensions for two perpendicular sides that form the triangle: one side measures \\(10\\) cm and the other measures \\(3\\) cm. These sides are not labeled directly as \"base\" or \"height,\" but they can be considered as such based on common geometric interpretations where the vertical side represents the height and the horizontal side represents the base.\n\nThe formula for the area of a triangle is given by:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the provided values:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\text{ cm} \\times 3 \\text{ cm}\n\\]\n\nCalculating the product inside the parentheses first:\n\n\\[\n10 \\times 3 = 30\n\\]\n\nThen multiplying by \\(\\frac{1}{2}\\):\n\n\\[\n\\frac{1}{2} \\times 30 = 15\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1336939633
+    },
+    {
+        "sno":7,
+        "answer":"To determine the area of the shaded triangle, we start by identifying its base and height. The problem provides us with two legs of the triangle, which are both equal to 10 cm. This means that the base and height of the triangle are both 10 cm.\n\nThe formula for the area of a triangle is given by:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the values of the base and height into the formula, we get:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 10 \\, \\text{cm} = \\frac{1}{2} \\times 100 \\, \\text{cm}^2 = 50 \\, \\text{cm}^2\n\\]\n\nTherefore, the area of the shaded triangle is:\n\n\\[\n\\boxed{50}\n\\]",
+        "finalanswer":"50",
+        "laststepreward":0.0389327183
+    },
+    {
+        "sno":8,
+        "answer":"To find the area of the shaded triangle, we need to determine the base and height of the triangle. The problem provides us with two horizontal segments that form the base of the triangle. These segments have lengths of 10 cm each.\n\nThe height of the triangle is given as 3 cm vertically downward from the top vertex to the bottom base segment.\n\nWe can use the formula for the area of a triangle:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nHere, the base \\(b\\) is 10 cm and the height \\(h\\) is 3 cm. Plugging these values into the formula, we get:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\times 3\n\\]\n\nFirst, multiply 10 by 3:\n\n\\[\n10 \\times 3 = 30\n\\]\n\nNext, multiply this result by \\(\\frac{1}{2}\\):\n\n\\[\n\\frac{1}{2} \\times 30 = 15\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1660626084
+    },
+    {
+        "sno":9,
+        "answer":"To determine the area of the shaded triangle, we first need to identify its base and height. From the problem statement, we can see that the base of the triangle is along the horizontal line segment connecting the points \\((0,0)\\) and \\((10,0)\\), which has a length of 10 cm. The height of the triangle is along the vertical line segment connecting the point \\((10,0)\\) to the point \\((10,3)\\), which also has a length of 3 cm.\n\nThe formula for the area \\(A\\) of a triangle is given by:\n\n\\[ A = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nSubstituting the values we have:\n\n\\[ A = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 = 15 \\, \\text{cm}^2 \\]\n\nThus, the area of the shaded triangle is \\(\\boxed{15}\\).",
+        "finalanswer":"15",
+        "laststepreward":0.1258125752
+    },
+    {
+        "sno":10,
+        "answer":"To determine the area of the shaded triangle, we start by identifying its base and height. From the diagram, the base and height of the triangle are clearly visible. The base of the triangle is given as 10 cm, which is also the horizontal distance on either side of the vertical line drawn through it. The height of the triangle is given as 3 cm, which is the vertical distance from the base to the top vertex.\n\nThe formula for the area of a triangle is:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\]\n\nSubstituting the known values into the formula, we get:\n\n\\[ \\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 = 15 \\, \\text{cm}^2 \\]\n\nThus, the area of the shaded triangle is:\n\n\\[ \\boxed{15} \\]",
+        "finalanswer":"15",
+        "laststepreward":0.1233098879
+    },
+    {
+        "sno":11,
+        "answer":"To determine the area of the shaded triangle, we first need to identify its base and height. The problem states that the base of the triangle is 10 cm and one of the vertical sides has a height of 3 cm. The other side has a height of 3 cm, which means it forms another right triangle with the same dimensions but rotated.\n\nThe area \\( A \\) of a triangle is given by the formula:\n\n\\[\nA = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nHere, the base of the shaded triangle is 10 cm and the height is 3 cm. Plugging these values into the formula, we get:\n\n\\[\nA = \\frac{1}{2} \\times 10 \\times 3 = \\frac{1}{2} \\times 30 = 15 \\text{ square centimeters}\n\\]\n\nTherefore, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.2069403827
+    },
+    {
+        "sno":12,
+        "answer":"To find the area of the shaded triangle, we start by identifying the given dimensions of the triangle. The base of the triangle is 10 cm and the height is also 3 cm. The formula for the area of a triangle is:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the given values into the formula, we get:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 = 15 \\, \\text{cm}^2\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1310340315
+    },
+    {
+        "sno":13,
+        "answer":"To find the area of the shaded triangle, we start by identifying its base and height. The problem states that the triangle's base is along the side of 10 cm and has a line segment of 3 cm raised vertically above it. Thus, the base \\(b\\) and the height \\(h\\) can be directly read from the given information:\n\n- Base (\\(b\\)) = 3 cm\n- Height (\\(h\\)) = 10 cm\n\nThe formula for the area \\(A\\) of a triangle is given by:\n\n\\[\nA = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the values for \\(b\\) and \\(h\\):\n\n\\[\nA = \\frac{1}{2} \\times 3 \\times 10\n\\]\n\nCalculating the multiplication inside the formula:\n\n\\[\nA = \\frac{1}{2} \\times 30 = 15\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.113910757
+    },
+    {
+        "sno":14,
+        "answer":"To determine the area of the shaded triangle, we start by identifying the base and height of the triangle. From the problem's diagram, it can be observed that the base of the triangle extends from one corner of the larger rectangle to another point on the opposite side, forming a horizontal distance of \\(10\\) cm. The height of the triangle is given as \\(3\\) cm.\n\nThe formula for the area of a triangle is given by:\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the known values into the formula, we get:\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm}\n\\]\n\nNext, we perform the multiplication:\n\\[\n\\text{Area} = \\frac{1}{2} \\times 30 \\, \\text{cm}^2 \n\\]\n\nFinally, we calculate the result:\n\\[\n\\text{Area} = 15 \\, \\text{cm}^2\n\\]\n\nThus, the area of the shaded triangle is:\n\\[\n\\boxed{15}\n\\]",
+        "finalanswer":"15",
+        "laststepreward":0.1301251948
+    },
+    {
+        "sno":15,
+        "answer":"To find the area of the shaded triangle, we start by identifying that the given figure consists of two congruent triangles. The base of each triangle is given as 10 cm, and the height is also given as 3 cm. \n\nThe formula for the area of a triangle is:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}\n\\]\n\nSubstituting the given values into the formula, we have:\n\n\\[\n\\text{Area} = \\frac{1}{2} \\times 10 \\, \\text{cm} \\times 3 \\, \\text{cm}\n\\]\n\nFirst, we multiply the base and the height:\n\n\\[\n10 \\, \\text{cm} \\times 3 \\, \\text{cm} = 30 \\, \\text{cm}^2\n\\]\n\nNext, we calculate half of this product:\n\n\\[\n\\frac{1}{2} \\times 30 \\, \\text{cm}^2 = 15 \\, \\text{cm}^2\n\\]\n\nThus, the area of the shaded triangle is:\n\n\\[\n\\boxed{15 \\, \\text{cm}^2}\n\\]",
+        "finalanswer":"15 \\, \\text{cm}^2",
+        "laststepreward":0.2231546938
+    }
+]

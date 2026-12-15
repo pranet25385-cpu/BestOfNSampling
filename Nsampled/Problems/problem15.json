@@ -1,0 +1,98 @@
+[
+    {
+        "sno":0,
+        "answer":"The given expression is \\( ab + 5b + 2a + 10 \\). We can factor this expression by grouping. Let's group the terms involving \\( b \\) together and the terms involving \\( a \\) together:\n\n\\[ ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10). \\]\n\nNow, we can factor out the greatest common factor from each group:\n\n\\[ (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5). \\]\n\nNotice that both terms have a common factor of \\( a + 5 \\). We can factor this out:\n\n\\[ b(a + 5) + 2(a + 5) = (b + 2)(a + 5). \\]\n\nSo, the factored form of the expression is\n\n\\[ \\boxed{(b + 2)(a + 5)}. \\]",
+        "finalanswer":"(b + 2)(a + 5)",
+        "laststepreward":0.9935951829
+    },
+    {
+        "sno":1,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will follow these steps:\n\n1. **Group the terms**: Group the first two terms together and the last two terms together.\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. **Factor out the greatest common factor (GCF)** from each group:\n   - For the first group, \\( ab + 5b \\), the GCF is \\( b \\). Factoring out \\( b \\) gives:\n     \\[\n     ab + 5b = b(a + 5)\n     \\]\n   - For the second group, \\( 2a + 10 \\), the GCF is \\( 2 \\). Factoring out \\( 2 \\) gives:\n     \\[\n     2a + 10 = 2(a + 5)\n     \\]\n\n3. **Rewrite the expression with the factored groups**:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n\n4. **Factor out the common binomial factor**: Notice that both terms now have a common factor of \\( (a + 5) \\).\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nThus, the fully factored form of the expression \\( ab + 5b + 2a + 10 \\) is \\(\\boxed{(a + 5)(b + 2)}\\).",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9978918433
+    },
+    {
+        "sno":2,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we need to group the terms in such a way that we can factor out common factors. Let's start by grouping the terms:\n\n\\[ ab + 5b + 2a + 10 = (ab + 2a) + (5b + 10). \\]\n\nNext, we factor out the greatest common factor from each grouped pair of terms:\n\n\\[ ab + 2a = a(b + 2) \\]\n\\[ 5b + 10 = 5(b + 2). \\]\n\nSo, the expression becomes:\n\n\\[ a(b + 2) + 5(b + 2). \\]\n\nNow, notice that both terms have a common factor of \\( b + 2 \\). We can factor this out:\n\n\\[ a(b + 2) + 5(b + 2) = (a + 5)(b + 2). \\]\n\nTherefore, the factored form of the expression is:\n\n\\[ \\boxed{(a + 5)(b + 2)}. \\]",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.7468281388
+    },
+    {
+        "sno":3,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will follow these steps:\n\n1. Group the terms in pairs that might share common factors:\n   \\[\n   (ab + 5b) + (2a + 10)\n   \\]\n\n2. Factor out the greatest common factor (GCF) from each pair:\n   - From the first pair \\( ab + 5b \\), factor out \\( b \\):\n     \\[\n     ab + 5b = b(a + 5)\n     \\]\n   - From the second pair \\( 2a + 10 \\), factor out \\( 2 \\):\n     \\[\n     2a + 10 = 2(a + 5)\n     \\]\n\n3. Now, rewrite the factored form of the original expression using these results:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n\n4. Notice that both terms now have a common factor of \\( (a + 5) \\). We can factor this out:\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nTherefore, the fully factored form of the expression is:\n\\[\n\\boxed{(a+5)(b+2)}\n\\]",
+        "finalanswer":"(a+5)(b+2)",
+        "laststepreward":0.9953066707
+    },
+    {
+        "sno":4,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we can group the terms in pairs and then look for common factors within these groups. Here's the step-by-step process:\n\n1. Group the first two terms together and the last two terms together:\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. Factor out the greatest common factor (GCF) from each group:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n   \n3. Notice that both terms now have a common factor of \\((a + 5)\\). We can factor this out:\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nThus, the factored form of the expression is \\(\\boxed{(a + 5)(b + 2)}\\).\n\nLet's verify this solution using Python code.\n```python\nfrom sympy import symbols, factor\r\n\r\n# Define the variables\r\na, b = symbols('a b')\r\n\r\n# Original expression\r\nexpression = a*b + 5*b + 2*a + 10\r\n\r\n# Factor the expression\r\nfactored_expression = factor(expression)\r\nprint(factored_expression)\n```",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9847895503
+    },
+    {
+        "sno":5,
+        "answer":"To factor the given expression, we can group the terms that have common factors:\n\n\\begin{align*}\nab + 5b + 2a + 10 &= (ab + 5b) + (2a + 10) \\\\\n&= b(a + 5) + 2(a + 5).\n\\end{align*}\n\nNow, notice that $(a + 5)$ is a common factor. We can factor it out:\n\n$$\nb(a + 5) + 2(a + 5) = (a + 5)(b + 2).\n$$\n\nSo, the factored form of the given expression is \n\n$$\\boxed{(a + 5)(b + 2)}.$$",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9938375354
+    },
+    {
+        "sno":6,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we can rearrange and group the terms in a way that allows us to factor out common factors. Let's start by grouping the terms involving \\( a \\) together and the terms involving \\( b \\) together:\n\n\\[ ab + 5b + 2a + 10 = (ab + 2a) + (5b + 10). \\]\n\nNow, we can factor out the greatest common factor from each group:\n\n\\[ (ab + 2a) + (5b + 10) = a(b + 2) + 5(b + 2). \\]\n\nNotice that both terms have a common factor of \\( (b + 2) \\). We can factor this out:\n\n\\[ a(b + 2) + 5(b + 2) = (a + 5)(b + 2). \\]\n\nThus, the factored form of the expression is \n\n\\[ \\boxed{(a + 5)(b + 2)}. \\]",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9750534296
+    },
+    {
+        "sno":7,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will group the terms in pairs and then look for common factors within each pair. Here are the steps:\n\n1. **Group the terms**: We can group the first two terms together and the last two terms together.\n\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. **Factor out the greatest common factor (GCF) from each group**:\n\n   For the first group, \\( ab + 5b \\):\n   \\[\n   ab + 5b = b(a + 5)\n   \\]\n   \n   For the second group, \\( 2a + 10 \\):\n   \\[\n   2a + 10 = 2(a + 5)\n   \\]\n\n   So, the expression becomes:\n   \\[\n   (b(a + 5)) + (2(a + 5))\n   \\]\n\n3. **Notice that \\((a + 5)\\) is a common factor**:\n\n   Now, factor out \\((a + 5)\\) from both groups:\n   \\[\n   (b(a + 5)) + (2(a + 5)) = (a + 5)(b + 2)\n   \\]\n\nThus, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is:\n\\[\n\\boxed{(a+5)(b+2)}\n\\]",
+        "finalanswer":"(a+5)(b+2)",
+        "laststepreward":0.9956615567
+    },
+    {
+        "sno":8,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will follow these steps:\n\n1. **Group the terms**: We can group the terms involving \\( b \\) together and the terms involving \\( a \\) together.\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. **Factor out the greatest common factor (GCF)** from each group:\n   - For the first group \\( ab + 5b \\), the GCF is \\( b \\).\n     \\[\n     ab + 5b = b(a + 5)\n     \\]\n   - For the second group \\( 2a + 10 \\), the GCF is \\( 2 \\).\n     \\[\n     2a + 10 = 2(a + 5)\n     \\]\n\n3. **Rewrite the expression using the factored forms**:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n\n4. **Factor out the common binomial factor \\( (a + 5) \\)**:\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nThus, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is \\(\\boxed{(a + 5)(b + 2)}\\).",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9973141551
+    },
+    {
+        "sno":9,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will follow these steps:\n\n1. **Group the terms**: We can group the terms in pairs to see if there are any common factors within each pair that can be factored out.\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. **Factor out the greatest common factor (GCF)** from each pair:\n   - For the first pair \\( ab + 5b \\), we can factor out \\( b \\):\n     \\[\n     ab + 5b = b(a + 5)\n     \\]\n   - For the second pair \\( 2a + 10 \\), we can factor out \\( 2 \\):\n     \\[\n     2a + 10 = 2(a + 5)\n     \\]\n\n3. **Rewrite the expression using the factored forms**:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n\n4. **Factor out the common binomial factor \\((a + 5)\\)**:\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nThus, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is \\(\\boxed{(a + 5)(b + 2)}\\).",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9978066087
+    },
+    {
+        "sno":10,
+        "answer":"To factor the given expression, we can group the terms involving \\(a\\) and those involving \\(b\\):\n\n\\[ ab + 5b + 2a + 10. \\]\n\nGrouping them together gives:\n\n\\[ (ab + 2a) + (5b + 10). \\]\n\nNow, factor out the common factors from each group. For the first group, there is an \\(a\\) that can be factored out, and for the second group, there are two numbers that multiply to \\(10\\) but add up to \\(5\\), which are \\(2\\) and \\(5\\). Thus,\n\n\\[ ab + 2a = a(b + 2), \\]\nand\n\\[ 5b + 10 = 5(b + 2). \\]\n\nPutting it all together, we have:\n\n\\[ a(b + 2) + 5(b + 2). \\]\n\nWe see that both groups now contain a common factor of \\(b + 2\\). So we can factor this out:\n\n\\[ (b + 2)(a + 5). \\]\n\nTherefore, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is \n\n\\[ \\boxed{(b + 2)(a + 5)}. \\]",
+        "finalanswer":"(b + 2)(a + 5)",
+        "laststepreward":0.8390231729
+    },
+    {
+        "sno":11,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will group the terms in pairs and look for common factors within each pair. The given expression is:\n\n\\[ ab + 5b + 2a + 10 \\]\n\nFirst, let's group the terms involving \\( b \\):\n\n\\[ (ab + 5b) + (2a + 10) \\]\n\nNow, factor out the greatest common factor from each pair:\n- For the first pair, \\( ab + 5b \\):\n  \\[ ab + 5b = b(a + 5) \\]\n  \n- For the second pair, \\( 2a + 10 \\):\n  \\[ 2a + 10 = 2(a + 5) \\]\n\nSo, the grouped expression becomes:\n\n\\[ b(a + 5) + 2(a + 5) \\]\n\nNotice that both terms have a common factor of \\( (a + 5) \\). We can factor this out:\n\n\\[ (a + 5)(b + 2) \\]\n\nThus, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is:\n\n\\[ \\boxed{(a + 5)(b + 2)} \\]",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9968392849
+    },
+    {
+        "sno":12,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we can follow these steps:\n\n1. **Group the terms**: Group the terms involving \\( b \\) together and the terms involving \\( a \\) together.\n   \\[\n   ab + 5b + 2a + 10 = (ab + 5b) + (2a + 10)\n   \\]\n\n2. **Factor out the greatest common factor (GCF)** from each group:\n   - For the first group, \\( ab + 5b \\), the GCF is \\( b \\).\n     \\[\n     ab + 5b = b(a + 5)\n     \\]\n   - For the second group, \\( 2a + 10 \\), the GCF is \\( 2 \\).\n     \\[\n     2a + 10 = 2(a + 5)\n     \\]\n\n3. **Rewrite the expression with the factored groups**:\n   \\[\n   (ab + 5b) + (2a + 10) = b(a + 5) + 2(a + 5)\n   \\]\n\n4. **Factor out the common binomial factor**:\n   Both terms have a common factor of \\( (a + 5) \\):\n   \\[\n   b(a + 5) + 2(a + 5) = (a + 5)(b + 2)\n   \\]\n\nTherefore, the factored form of the expression \\( ab + 5b + 2a + 10 \\) is \\(\\boxed{(a+5)(b+2)}\\).",
+        "finalanswer":"(a+5)(b+2)",
+        "laststepreward":0.9971524477
+    },
+    {
+        "sno":13,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will group the terms in pairs and look for common factors within each pair. Let's start by grouping the terms:\n\n\\[ ab + 5b + 2a + 10 \\]\n\nFirst, let's group the terms involving \\( a \\) together and the terms involving \\( b \\) together:\n\n\\[ (ab + 2a) + (5b + 10) \\]\n\nNow, factor out the greatest common factor from each group:\n\nFor the first group \\( ab + 2a \\):\n- The GCF is \\( a \\).\n- So, \\( ab + 2a = a(b + 2) \\).\n\nFor the second group \\( 5b + 10 \\):\n- The GCF is \\( 5 \\).\n- So, \\( 5b + 10 = 5(b + 2) \\).\n\nPutting it all together, we have:\n\n\\[ ab + 5b + 2a + 10 = a(b + 2) + 5(b + 2) \\]\n\nNotice that both groups now have a common factor of \\( (b + 2) \\). We can factor this out:\n\n\\[ a(b + 2) + 5(b + 2) = (a + 5)(b + 2) \\]\n\nThus, the factored form of the expression is:\n\n\\[\n\\boxed{(a + 5)(b + 2)}\n\\]",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9558228254
+    },
+    {
+        "sno":14,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will group the terms in pairs and then factor out the greatest common factor from each pair. Here are the steps:\n\n1. Group the terms in pairs:\n   \\[\n   (ab + 5b) + (2a + 10)\n   \\]\n\n2. Factor out the greatest common factor from each pair:\n   \\[\n   b(a + 5) + 2(a + 5)\n   \\]\n\n3. Notice that both terms have a common factor of \\( (a + 5) \\). We can factor this out:\n   \\[\n   (a + 5)(b + 2)\n   \\]\n\nSo, the factored form of the expression is \\(\\boxed{(a+5)(b+2)}\\).",
+        "finalanswer":"(a+5)(b+2)",
+        "laststepreward":0.9979148507
+    },
+    {
+        "sno":15,
+        "answer":"To factor the expression \\( ab + 5b + 2a + 10 \\), we will group the terms in pairs and look for common factors within each pair. Let's start by grouping the terms:\n\n\\[ ab + 5b + 2a + 10 \\]\n\nWe can rewrite it as:\n\n\\[ (ab + 5b) + (2a + 10) \\]\n\nNow, let's factor out the greatest common factor (GCF) from each pair:\n\nFor the first pair \\( ab + 5b \\):\n- Both terms have a GCF of \\( b \\).\nSo, factor out \\( b \\):\n\n\\[ b(a + 5) \\]\n\nFor the second pair \\( 2a + 10 \\):\n- Both terms have a GCF of \\( 2 \\).\nSo, factor out \\( 2 \\):\n\n\\[ 2(a + 5) \\]\n\nCombining these factored parts, we get:\n\n\\[ ab + 5b + 2a + 10 = b(a + 5) + 2(a + 5) \\]\n\nNotice that both terms now share a common factor of \\( a + 5 \\). We can factor this out:\n\n\\[ b(a + 5) + 2(a + 5) = (a + 5)(b + 2) \\]\n\nThus, the fully factored form of the expression is:\n\n\\[\n\\boxed{(a + 5)(b + 2)}\n\\]",
+        "finalanswer":"(a + 5)(b + 2)",
+        "laststepreward":0.9959903359
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "sno":0,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\), we can identify \\(x_1 = 2\\), \\(y_1 = -6\\), \\(x_2 = -4\\), and \\(y_2 = 3\\). Plugging these values into the distance formula, we get:\n\n\\[\nd = \\sqrt{((-4) - 2)^2 + (3 - (-6))^2}\n\\]\n\nFirst, calculate the differences inside the parentheses:\n\n\\[\n-4 - 2 = -6\n\\]\n\\[\n3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, square these differences:\n\n\\[\n(-6)^2 = 36\n\\]\n\\[\n9^2 = 81\n\\]\n\nNow, sum the squared differences:\n\n\\[\n36 + 81 = 117\n\\]\n\nFinally, take the square root of the sum:\n\n\\[\nd = \\sqrt{117}\n\\]\n\nSince \\(117\\) cannot be simplified further under the square root, the distance is left in its simplest radical form:\n\n\\[\n\\boxed{\\sqrt{117}}\n\\]",
+        "finalanswer":"\\sqrt{117}",
+        "laststepreward":0.5861247182
+    },
+    {
+        "sno":1,
+        "answer":"To find the distance between the points \\((2, -6)\\) and \\((-4, 3)\\), we use the distance formula:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nHere, \\( (x_1, y_1) = (2, -6) \\) and \\( (x_2, y_2) = (-4, 3) \\).\n\nFirst, calculate the differences in the coordinates:\n\n\\[ x_2 - x_1 = -4 - 2 = -6 \\]\n\\[ y_2 - y_1 = 3 - (-6) = 3 + 6 = 9 \\]\n\nNext, square these differences:\n\n\\[ (-6)^2 = 36 \\]\n\\[ 9^2 = 81 \\]\n\nNow, sum these squared differences:\n\n\\[ 36 + 81 = 117 \\]\n\nFinally, take the square root of the sum to find the distance:\n\n\\[ d = \\sqrt{117} \\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[ \\boxed{\\sqrt{117}} \\]",
+        "finalanswer":"\\sqrt{117}",
+        "laststepreward":0.7656494975
+    },
+    {
+        "sno":2,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\):\n\n- Point \\(A\\) has coordinates \\((2, -6)\\)\n- Point \\(B\\) has coordinates \\((-4, 3)\\)\n\nWe'll calculate the differences in their respective coordinates:\n\n\\[\nx_2 - x_1 = (-4) - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, we substitute these values into the distance formula:\n\n\\[\nd = \\sqrt{(-6)^2 + 9^2}\n\\]\n\nNow, calculate the squares:\n\n\\[\n(-6)^2 = 36\n\\]\n\\[\n9^2 = 81\n\\]\n\nAdd the results together:\n\n\\[\n36 + 81 = 117\n\\]\n\nFinally, take the square root of the sum:\n\n\\[\nd = \\sqrt{117} = \\sqrt{9 \\cdot 13} = 3\\sqrt{13}\n\\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9848477244
+    },
+    {
+        "sno":3,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nGiven the points \\( (2, -6) \\) and \\( (-4, 3) \\):\n\n- First point: \\( (x_1, y_1) = (2, -6) \\)\n- Second point: \\( (x_2, y_2) = (-4, 3) \\)\n\nSubstitute these coordinates into the distance formula:\n\n\\[ d = \\sqrt{((-4) - 2)^2 + (3 - (-6))^2} \\]\n\\[ d = \\sqrt{(-4 - 2)^2 + (3 + 6)^2} \\]\n\\[ d = \\sqrt{(-6)^2 + 9^2} \\]\n\nNext, compute the squares:\n\n\\[ (-6)^2 = 36 \\]\n\\[ 9^2 = 81 \\]\n\nAdd these results together:\n\n\\[ d = \\sqrt{36 + 81} \\]\n\\[ d = \\sqrt{117} \\]\n\nNow, factorize \\(117\\) into its prime factors:\n\n\\[ 117 = 9 \\times 13 \\]\n\\[ 117 = 3^2 \\times 13 \\]\n\nSince the square root of a product equals the product of the square roots:\n\n\\[ \\sqrt{117} = \\sqrt{3^2 \\times 13} \\]\n\\[ \\sqrt{117} = 3\\sqrt{13} \\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[ \\boxed{3\\sqrt{13}} \\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9827219844
+    },
+    {
+        "sno":4,
+        "answer":"To determine the distance beween the two given points, we use the distance formula:\n\n$$d = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$\n\nSubstituting our values into this equation, we have:\n\n$$d = \\sqrt{(-4-2)^2+ (3+6)^2}$$\n$$= \\sqrt{(-6)^2 -(9)^2}$$\n$$= \\sqrt{36 - 81}$$\n$$= \\sqrt{-45}$$\n\nHence, the distance is $\\boxed{-\\sqrt{45}}$ which simplifies to $\\boxed{-3\\sqrt{5}}$.",
+        "finalanswer":"-3\\sqrt{5}",
+        "laststepreward":0.0661111623
+    },
+    {
+        "sno":5,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\) on a coordinate plane, we use the distance formula:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nIn this problem, the points are \\((2, -6)\\) and \\((-4, 3)\\). Let's denote these points as \\( A = (2, -6) \\) and \\( B = (-4, 3) \\).\n\nFirst, calculate the differences in the coordinates:\n- The difference in the \\( x \\)-coordinates: \\( x_2 - x_1 = -4 - 2 = -6 \\)\n- The difference in the \\( y \\)-coordinates: \\( y_2 - y_1 = 3 - (-6) = 3 + 6 = 9 \\)\n\nNext, square these differences:\n- Square the \\( x \\)-difference: \\( (-6)^2 = 36 \\)\n- Square the \\( y \\)-difference: \\( 9^2 = 81 \\)\n\nNow, sum the squared differences:\n\\[ 36 + 81 = 117 \\]\n\nFinally, take the square root of the sum to find the distance:\n\\[ d = \\sqrt{117} \\]\n\nWe can simplify \\(\\sqrt{117}\\) further since \\(117\\) can be factored into \\(9 \\times 13\\):\n\\[ \\sqrt{117} = \\sqrt{9 \\times 13} = \\sqrt{9} \\times \\sqrt{13} = 3\\sqrt{13} \\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\\[ \\boxed{3\\sqrt{13}} \\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9936435223
+    },
+    {
+        "sno":6,
+        "answer":"To find the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\), let's identify \\(x_1, y_1, x_2,\\) and \\(y_2\\) accordingly:\n- \\(x_1 = 2\\)\n- \\(y_1 = -6\\)\n- \\(x_2 = -4\\)\n- \\(y_2 = 3\\)\n\nSubstitute these values into the distance formula:\n\n\\[\nd = \\sqrt{((-4) - 2)^2 + (3 - (-6))^2}\n\\]\n\nCalculate the differences inside the parentheses:\n\n\\[\nd = \\sqrt{(-4 - 2)^2 + (3 + 6)^2}\n\\]\n\\[\nd = \\sqrt{(-6)^2 + (9)^2}\n\\]\n\nSquare the numbers:\n\n\\[\nd = \\sqrt{36 + 81}\n\\]\n\nAdd the squared values:\n\n\\[\nd = \\sqrt{117}\n\\]\n\nSimplify the square root if possible:\n\n\\[\nd = \\sqrt{9 \\times 13} = \\sqrt{9} \\times \\sqrt{13} = 3\\sqrt{13}\n\\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9952341914
+    },
+    {
+        "sno":7,
+        "answer":"To determine the distance between the two given points \\( A = (2, -6) \\) and \\( B = (-4, 3) \\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nFirst, extract the coordinates of point \\( A \\) and point \\( B \\):\n- Point \\( A \\): \\( (x_1, y_1) = (2, -6) \\)\n- Point \\( B \\): \\( (x_2, y_2) = (-4, 3) \\)\n\nNext, calculate the differences in the \\( x \\)-coordinates (\\( x_2 - x_1 \\)) and \\( y \\)-coordinates (\\( y_2 - y_1 \\)):\n\\[\nx_2 - x_1 = -4 - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNow, substitute these values into the distance formula:\n\\[\nd = \\sqrt{(-6)^2 + 9^2}\n\\]\n\nCalculate the squares of the differences:\n\\[\n(-6)^2 = 36 \\\\\n9^2 = 81\n\\]\n\nAdd these squared values together:\n\\[\n36 + 81 = 117\n\\]\n\nFinally, take the square root of the sum:\n\\[\nd = \\sqrt{117} \n\\]\n\nTo express this in simplest radical form, factorize 117:\n\\[\n117 = 3^2 \\times 13 \n\\]\n\nThus,\n\\[\n\\sqrt{117} = \\sqrt{3^2 \\times 13} = 3\\sqrt{13}\n\\]\n\nTherefore, the distance between the points \\( (2, -6) \\) and \\( (-4, 3) \\) is:\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9825169444
+    },
+    {
+        "sno":8,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\):\n\n- \\(x_1 = 2\\)\n- \\(y_1 = -6\\)\n- \\(x_2 = -4\\)\n- \\(y_2 = 3\\)\n\nFirst, calculate the differences in the x-coordinates and y-coordinates:\n\n\\[\nx_2 - x_1 = -4 - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, square these differences:\n\n\\[\n(-6)^2 = 36\n\\]\n\\[\n9^2 = 81\n\\]\n\nAdd the squared differences:\n\n\\[\n36 + 81 = 117\n\\]\n\nNow, take the square root of the sum:\n\n\\[\nd = \\sqrt{117}\n\\]\n\nTo simplify \\(\\sqrt{117}\\), note that \\(117\\) can be factored into prime factors:\n\n\\[\n117 = 3^2 \\times 13\n\\]\n\nThus,\n\n\\[\n\\sqrt{117} = \\sqrt{3^2 \\times 13} = 3\\sqrt{13}\n\\]\n\nTherefore, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9898586869
+    },
+    {
+        "sno":9,
+        "answer":"To find the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\), let's assign these coordinates to \\((x_1, y_1)\\) and \\((x_2, y_2)\\):\n\n\\[\n(x_1, y_1) = (2, -6)\n\\]\n\\[\n(x_2, y_2) = (-4, 3)\n\\]\n\nFirst, compute the differences \\(x_2 - x_1\\) and \\(y_2 - y_1\\):\n\n\\[\nx_2 - x_1 = -4 - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, square these differences:\n\n\\[\n(x_2 - x_1)^2 = (-6)^2 = 36\n\\]\n\\[\n(y_2 - y_1)^2 = 9^2 = 81\n\\]\n\nAdd the squared differences:\n\n\\[\n(x_2 - x_1)^2 + (y_2 - y_1)^2 = 36 + 81 = 117\n\\]\n\nFinally, take the square root of the sum to find the distance:\n\n\\[\nd = \\sqrt{117} = \\sqrt{9 \\times 13} = 3\\sqrt{13}\n\\]\n\nTherefore, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.993689537
+    },
+    {
+        "sno":10,
+        "answer":"To find the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\), let's identify \\(x_1\\), \\(y_1\\), \\(x_2\\), and \\(y_2\\) as follows:\n\n\\[\n(x_1, y_1) = (2, -6)\n\\]\n\\[\n(x_2, y_2) = (-4, 3)\n\\]\n\nFirst, calculate the differences \\(x_2 - x_1\\) and \\(y_2 - y_1\\):\n\n\\[\nx_2 - x_1 = -4 - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, square these differences:\n\n\\[\n(x_2 - x_1)^2 = (-6)^2 = 36\n\\]\n\\[\n(y_2 - y_1)^2 = 9^2 = 81\n\\]\n\nThen, sum these squared values:\n\n\\[\n(x_2 - x_1)^2 + (y_2 - y_1)^2 = 36 + 81 = 117\n\\]\n\nFinally, take the square root of the sum to find the distance:\n\n\\[\nd = \\sqrt{117} = \\sqrt{9 \\times 13} = \\sqrt{9} \\times \\sqrt{13} = 3\\sqrt{13}\n\\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9956869483
+    },
+    {
+        "sno":11,
+        "answer":"The distance, denoted by \\(d\\), between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\) on a coordinate plane can be calculated using the distance formula:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\), we can identify:\n- \\(x_1 = 2\\)\n- \\(y_1 = -6\\)\n- \\(x_2 = -4\\)\n- \\(y_2 = 3\\)\n\nSubstituting these values into the distance formula:\n\n\\[\nd = \\sqrt{((-4) - 2)^2 + (3 - (-6))^2}\n\\]\n\nSimplify inside the parentheses first:\n\n\\[\nd = \\sqrt{(-4 - 2)^2 + (3 + 6)^2}\n\\]\n\\[\nd = \\sqrt{(-6)^2 + 9^2}\n\\]\n\nNext, calculate the squares:\n\n\\[\nd = \\sqrt{36 + 81}\n\\]\n\nAdd the results:\n\n\\[\nd = \\sqrt{117}\n\\]\n\nFinally, simplify the square root if possible. We recognize that \\(117\\) can be factored into prime factors:\n\n\\[\n117 = 3 \\times 39\n\\]\n\\[\n117 = 3 \\times 3 \\times 13\n\\]\n\\[\n117 = 3^2 \\times 13\n\\]\n\nSince \\(3^2 = 9\\), we can rewrite the expression under the square root as:\n\n\\[\nd = \\sqrt{3^2 \\times 13} = 3\\sqrt{13}\n\\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.933221221
+    },
+    {
+        "sno":12,
+        "answer":"To find the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula derived from the Pythagorean Theorem:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nIn this problem, the coordinates of the first point are \\((2, -6)\\) and the coordinates of the second point are \\((-4, 3)\\). Let's plug these values into the distance formula step by step.\n\nFirst, identify \\(x_1\\), \\(y_1\\), \\(x_2\\), and \\(y_2\\):\n- \\(x_1 = 2\\)\n- \\(y_1 = -6\\)\n- \\(x_2 = -4\\)\n- \\(y_2 = 3\\)\n\nNext, calculate the differences between the corresponding coordinates:\n- \\(x_2 - x_1 = -4 - 2 = -6\\)\n- \\(y_2 - y_1 = 3 - (-6) = 3 + 6 = 9\\)\n\nNow, square these differences:\n- \\((-6)^2 = 36\\)\n- \\(9^2 = 81\\)\n\nAdd the squared differences together:\n\\[ 36 + 81 = 117 \\]\n\nFinally, take the square root of the sum:\n\\[ d = \\sqrt{117} \\]\n\nWe can simplify \\(\\sqrt{117}\\) because it can be factored into prime factors:\n\\[ 117 = 3^2 \\times 13 \\]\n\nThus,\n\\[ \\sqrt{117} = \\sqrt{3^2 \\times 13} = 3\\sqrt{13} \\]\n\nTherefore, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is:\n\\[ \\boxed{3\\sqrt{13}} \\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9916913509
+    },
+    {
+        "sno":13,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\):\n\n1. Identify \\(x_1\\) and \\(y_1\\):\n   \\[\n   x_1 = 2, \\quad y_1 = -6\n   \\]\n\n2. Identify \\(x_2\\) and \\(y_2\\):\n   \\[\n   x_2 = -4, \\quad y_2 = 3\n   \\]\n\n3. Substitute these values into the distance formula:\n   \\[\n   d = \\sqrt{((-4) - 2)^2 + (3 - (-6))^2}\n   \\]\n   \n4. Simplify inside the parentheses:\n   \\[\n   d = \\sqrt{(-6)^2 + (9)^2}\n   \\]\n   \n5. Calculate the squares:\n   \\[\n   d = \\sqrt{36 + 81}\n   \\]\n   \n6. Add the results:\n   \\[\n   d = \\sqrt{117}\n   \\]\n\n7. Simplify the square root if possible. Notice that \\(117 = 9 \\times 13\\), and since 9 is perfect square:\n   \\[\n   \\sqrt{117} = \\sqrt{9 \\times 13} = \\sqrt{9} \\times \\sqrt{13} = 3\\sqrt{13}\n   \\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) in simplest radical form is:\n\n\\[\n\\boxed{3\\sqrt{13}}\n\\]",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9909760356
+    },
+    {
+        "sno":14,
+        "answer":"To determine the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[\nd = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\n\\]\n\nGiven the coordinates \\((2, -6)\\) and \\((-4, 3)\\):\n\n- \\(x_1 = 2\\)\n- \\(y_1 = -6\\)\n- \\(x_2 = -4\\)\n- \\(y_2 = 3\\)\n\nFirst, calculate the differences in the \\(x\\) and \\(y\\) coordinates:\n\n\\[\nx_2 - x_1 = -4 - 2 = -6\n\\]\n\\[\ny_2 - y_1 = 3 - (-6) = 3 + 6 = 9\n\\]\n\nNext, square these differences:\n\n\\[\n(x_2 - x_1)^2 = (-6)^2 = 36\n\\]\n\\[\n(y_2 - y_1)^2 = 9^2 = 81\n\\]\n\nNow, sum the squared differences:\n\n\\[\n(x_2 - x_1)^2 + (y_2 - y_1)^2 = 36 + 81 = 117\n\\]\n\nFinally, take the square root of this sum to find the distance:\n\n\\[\nd = \\sqrt{117} = \\sqrt{9 \\times 13} = 3\\sqrt{13}\n\\]\n\nThus, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is \\(\\boxed{3\\sqrt{13}}\\).",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9973888993
+    },
+    {
+        "sno":15,
+        "answer":"To find the distance between two points \\((x_1, y_1)\\) and \\((x_2, y_2)\\), we use the distance formula:\n\n\\[ d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} \\]\n\nGiven the points \\((2, -6)\\) and \\((-4, 3)\\):\n\n1. Identify \\(x_1\\) and \\(y_1\\):\n   \\[ x_1 = 2 \\]\n   \\[ y_1 = -6 \\]\n\n2. Identify \\(x_2\\) and \\(y_2\\):\n   \\[ x_2 = -4 \\]\n   \\[ y_2 = 3 \\]\n\n3. Substitute these values into the distance formula:\n   \n    \\[\n    d = \\sqrt{(-4 - 2)^2 + (3 - (-6))^2}\n    \\]\n\n4. Simplify inside the parentheses:\n    \n    \\[\n    d = \\sqrt{(-4 - 2)^2 + (3 + 6)^2}\n    \\]\n    \\[\n    d = \\sqrt{(-6)^2 + (9)^2}\n    \\]\n\n5. Square the numbers inside the square roots:\n    \n    \\[\n    d = \\sqrt{36 + 81}\n    \\]\n    \\[\n    d = \\sqrt{117}\n    \\]\n\n6. Simplify the square root of 117 by factoring it into its prime factors or using a calculator:\n\n    Since \\(117 = 3^2 \\times 13\\), we can write:\n    \n    \\[\n    \\sqrt{117} = \\sqrt{3^2 \\times 13} = 3\\sqrt{13}\n    \\]\n\nTherefore, the distance between the points \\((2, -6)\\) and \\((-4, 3)\\) is \\(\\boxed{3\\sqrt{13}}\\).",
+        "finalanswer":"3\\sqrt{13}",
+        "laststepreward":0.9845693707
+    }
+]

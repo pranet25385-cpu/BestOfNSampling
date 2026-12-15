@@ -1,0 +1,98 @@
+[
+    {
+        "sno":0,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that:\n\n1. \\(\\sin(\\theta) = -\\frac{1}{2}\\)\n2. \\(-\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2}\\)\n\nWe start by recalling the values of the sine function over one period, which is \\(2\\pi\\):\n\n- \\(\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}\\)\n- \\(\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}\\)\n\nSince the sine function is negative in the fourth quadrant, we look at the equivalent positive angle within the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nThus,\n\n\\[ \\arcsin\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}. \\]\n\nTherefore, the final answer is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9977949858
+    },
+    {
+        "sno":1,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(\\theta\\) lies within the range of the arcsine function, which is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nFirst, recall that the sine function is negative in the fourth quadrant. The reference angle for which \\(\\sin x = \\frac{1}{2}\\) is \\(\\frac{\\pi}{6}\\). Since \\(\\sin \\theta = -\\frac{1}{2}\\), the angle must be in the fourth quadrant where the sine value is negative. Therefore, the angle \\(\\theta\\) can be expressed as:\n\n\\[\n\\theta = 2\\pi - \\frac{\\pi}{6}\n\\]\n\nSimplifying this expression, we get:\n\n\\[\n\\theta = \\frac{12\\pi}{6} - \\frac{\\pi}{6} = \\frac{11\\pi}{6}\n\\]\n\nThus, the value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.5553004146
+    },
+    {
+        "sno":2,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the range of the arcsine function \\(\\arcsin x\\) is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\). This means the output of \\(\\arcsin x\\) will always lie within this interval.\n\nNext, consider the value \\(\\sin \\theta = -\\frac{1}{2}\\). We know from trigonometry tables or basic values that:\n\n\\[\n\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\n\\]\n\nThis is because the sine function has negative values in the fourth quadrant where angles like \\(-\\frac{\\pi}{6}\\) position themselves. The reference angle for which \\(\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\\) is \\(\\frac{\\pi}{6}\\), but since we are considering the negative sine, the angle in the fourth quadrant is \\(2\\pi - \\frac{\\pi}{6} = -\\frac{\\pi}{6} + 2\\pi = -\\frac{\\pi}{6} + \\frac{12\\pi}{6} = \\frac{11\\pi}{6}\\), which simplifies back to \\(-\\frac{\\pi}{6}\\).\n\nSince our desired angle must lie within the range \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), we use the equivalent positive angle, which is \\(\\pi - \\frac{\\pi}{6} = \\frac{6\\pi}{6} - \\frac{\\pi}{6} = \\frac{5\\pi}{6}\\).\n\nThus, the value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9144571424
+    },
+    {
+        "sno":3,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(\\theta\\) lies within the range of the arcsine function, which is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nFirst, recall the values of sine for common angles. We know that:\n\n\\[\n\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\n\\]\n\nThis value falls within the range \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), so it satisfies the condition for the arcsine function. Therefore, the principal value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[\n\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}\n\\]\n\nThus, the final answer is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9991418123
+    },
+    {
+        "sno":4,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to find the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(0 \\leq \\theta \\leq \\pi\\) because the range of the arcsine function is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nWe know from trigonometry that \\(\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\\). Since sine is negative in the third and fourth quadrants, and considering our domain constraint, we look at the angle where sine is negative and within \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), which is \\(-\\frac{\\pi}{6}\\).\n\nThus, \\(\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}\\).\n\nThe final answer is \\(\\boxed{-\\frac{\\pi}{6}}\\).",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.6546250582
+    },
+    {
+        "sno":5,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that:\n\n\\[ \\sin \\theta = -\\frac{1}{2} \\]\n\nand\n\n\\[ -\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2} \\]\n\nWe know that:\n\n\\[ \\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2} \\]\n\nSince \\(-\\frac{\\pi}{6}\\) is within the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), it satisfies all the conditions given in the problem. Therefore, we have:\n\n\\[ \\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6} \\]\n\nThus, the final answer is:\n\n\\[ \\boxed{-\\frac{\\pi}{6}} \\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9971967936
+    },
+    {
+        "sno":6,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the sine function is negative in the third quadrant. The reference angle for an angle where \\(\\sin\\) is positive can be found using the inverse function properties. Here's the step-by-step approach:\n\n1. **Identify the range**: \n   The arcsine function, denoted \\(\\arcsin x\\), returns the principal value which lies within the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\n2. **Reference angle**: \n   For \\( \\sin x = \\frac{1}{2} \\), the reference angle is \\(\\frac{\\pi}{6}\\).\n\n3. **Third Quadrant**: \n   Since \\(\\sin x\\) is negative (\\(-\\frac{1}{2}\\)), the angle will lie in the third quadrant.\n\n4. **Find the specific angle**:\n   In the third quadrant, angles are given as \\(180^\\circ + \\theta\\), or equivalently, \\(3\\pi\/2 + \\theta\\) in radians.\n\nGiven that our reference angle is \\(\\frac{\\pi}{6}\\):\n\n\\[ x = 3\\pi\/2 + \\frac{\\pi}{6} \\]\n\nNow, let's perform the addition:\n\n\\[ 3\\pi\/2 + \\frac{\\pi}{6} = \\frac{9\\pi}{6} + \\frac{\\pi}{6} = \\frac{10\\pi}{6} \\]\n\nSimplify this result:\n\n\\[ \\frac{10\\pi}{6} = \\frac{5\\pi}{3} \\]\n\nTherefore, the angle \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.7295184135
+    },
+    {
+        "sno":7,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the range of the arcsine function \\(\\arcsin x\\) is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\). This means that the output of \\(\\arcsin x\\) will always be an angle between \\(-\\frac{\\pi}{2}\\) and \\(\\frac{\\pi}{2}\\).\n\nNext, consider the value \\(\\sin \\theta = -\\frac{1}{2}\\). We know from trigonometry that \\(\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\\). This is because the sine function is negative in the fourth quadrant, where angles are measured from \\(3\\pi\/2\\) to \\(2\\pi\\).\n\nSince \\(-\\frac{\\pi}{6}\\) lies within the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), it is a valid input for the arcsine function. Therefore,\n\n\\[\n\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}.\n\\]\n\nThus, the final answer is\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}.\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9944863915
+    },
+    {
+        "sno":8,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the range of the arcsine function \\(\\arcsin x\\) is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\). This means the output will always lie within these bounds.\n\nNext, let's consider the value \\(\\sin \\theta = -\\frac{1}{2}\\). The sine function is negative in the third and fourth quadrants. However, since the range of \\(\\arcsin x\\) is restricted to \\([-\\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), we are only interested in the angles where the sine is non-negative.\n\nIn the first quadrant, \\(\\sin \\theta = \\frac{1}{2}\\). In this case, the angle \\(\\theta\\) would be \\( \\frac{\\pi}{6} \\).\n\nSince we are looking for an angle where \\(\\sin \\theta = -\\frac{1}{2}\\), it must correspond to an angle in the fourth quadrant because the sine function is negative there. The reference angle is \\(\\frac{\\pi}{6}\\), so the angle in the fourth quadrant is:\n\n\\[ 2\\pi - \\frac{\\pi}{6} \\]\n\nCalculating this:\n\n\\[ 2\\pi - \\frac{\\pi}{6} = \\frac{12\\pi}{6} - \\frac{\\pi}{6} = \\frac{11\\pi}{6} \\]\n\nThus, the angle whose sine is \\(-\\frac{1}{2}\\) is \\(\\frac{11\\pi}{6}\\).\n\nTherefore, the final answer is:\n\n\\[\n\\boxed{\\frac{11\\pi}{6}}\n\\]",
+        "finalanswer":"\\frac{11\\pi}{6}",
+        "laststepreward":0.0310923774
+    },
+    {
+        "sno":9,
+        "answer":"To find \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(\\theta\\) lies within the range of the arcsine function, which is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nFirst, recall the values of the sine function at some key angles:\n- \\(\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\\)\n- \\(\\sin \\left( \\frac{5\\pi}{6} \\right) = \\frac{1}{2}\\)\n\nFrom these values, we can see that \\(\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\\). This is because the sine function is odd, meaning \\(\\sin(-\\theta) = -\\sin(\\theta)\\).\n\nThus, \\(\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}\\).\n\nSo, the final answer is \\(\\boxed{-\\frac{\\pi}{6}}\\).",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.997658968
+    },
+    {
+        "sno":10,
+        "answer":"To find \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the range of the arcsine function \\(\\arcsin x\\) is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\). This means the output of \\(\\arcsin x\\) will always be within this interval.\n\nNext, consider the unit circle or trigonometric values of common angles. The sine of an angle is \\(-\\frac{1}{2}\\) at specific angles. These angles are:\n\n\\[ \\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2} \\]\n\\[ \\sin \\left( \\pi - \\frac{\\pi}{6} \\right) = \\sin \\left( \\frac{5\\pi}{6} \\right) = \\frac{1}{2} \\]\n\nWe can use these values to find the corresponding arcsine values. Since \\(\\arcsin x\\) returns the principal value in the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), we take the negative angle for the sine value \\(-\\frac{1}{2}\\):\n\n\\[ \\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6} \\]\n\nThus, the value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) in radians is:\n\n\\[ \\boxed{-\\frac{\\pi}{6}} \\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9968425035
+    },
+    {
+        "sno":11,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(-\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2}\\).\n\nFirst, recall the values of the sine function at some common angles:\n- \\(\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\\)\n- \\(\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\\)\n\nSince we are looking for an angle whose sine is \\(-\\frac{1}{2}\\), and considering the range \\(-\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2}\\), the angle must be \\(-\\frac{\\pi}{6}\\).\n\nThus, \\(\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}\\).\n\nThe final answer is \\(\\boxed{-\\frac{\\pi}{6}}\\).",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9987253547
+    },
+    {
+        "sno":12,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nWe will use the unit circle, which provides values for trigonometric functions at various angles. The reference angle for an angle that results in a positive sine value is considered when determining other possible solutions within the given range of the arcsine function.\n\nThe angle whose sine is \\(\\frac{1}{2}\\) corresponds to \\(30^\\circ\\) or \\(\\frac{\\pi}{6}\\) radians because:\n\n\\[\n\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\n\\]\n\nSince the sine function is negative in the third quadrant, the angle in the third quadrant that has the same absolute value of sine but its sign flipped is:\n\n\\[\n\\pi - \\left( \\frac{\\pi}{6} \\right) = \\pi - \\frac{\\pi}{6} = \\frac{6\\pi}{6} - \\frac{\\pi}{6} = \\frac{5\\pi}{6}\n\\]\n\nThus, the solution \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) lies in the fourth quadrant where the sine value would be negative. Therefore, the fourth quadrant angle corresponding to this sine value is:\n\n\\[\n- \\left( \\frac{5\\pi}{6} \\right) = -\\frac{5\\pi}{6}\n\\]\n\nHowever, since we are looking for a positive angle between \\(-\\pi\\) and \\(\\pi\\), we convert \\(-\\frac{5\\pi}{6}\\) to a positive equivalent:\n\n\\[\n-\\frac{5\\pi}{6} \\text{ radians} = 2\\pi - \\frac{5\\pi}{6} = \\frac{12\\pi}{6} - \\frac{5\\pi}{6} = \\frac{7\\pi}{6}\n\\]\n\nTherefore, the correct positive angle in the interval \\([- \\pi, \\pi]\\) is:\n\n\\[\n\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{5\\pi}{6}\n\\]\n\nHence, our final answer is:\n\n\\[\\boxed{-\\frac{5\\pi}{6}}\\]",
+        "finalanswer":"-\\frac{5\\pi}{6}",
+        "laststepreward":0.0169031341
+    },
+    {
+        "sno":13,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle whose sine is \\(-\\frac{1}{2}\\).\n\nFirst, recall that the domain of the \\(\\arcsin\\) function is \\([-1, 1]\\). This means that the argument of \\(\\arcsin\\) must lie within this interval. Here, \\(-\\frac{1}{2}\\) is within the interval \\([-1, 1]\\), so it is valid as an input to the \\(\\arcsin\\) function.\n\nNext, consider the range of the \\(\\arcsin\\) function, which is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\). The arcsine function returns an angle between \\(-\\frac{\\pi}{2}\\) and \\(\\frac{\\pi}{2}\\) such that its sine is equal to the given value.\n\nWe know that:\n\\[\n\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\n\\]\n\nThus,\n\\[\n\\arcsin \\left( -\\frac{1}{2} \\right) = -\\frac{\\pi}{6}\n\\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9991958737
+    },
+    {
+        "sno":14,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(\\theta\\) is within the range of the arcsine function, which is \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nFirst, recall that the sine function is negative in the third and fourth quadrants. However, since the domain of the arcsine function is restricted to \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\), we are only interested in the interval \\([- \\frac{\\pi}{2}, \\frac{\\pi}{2}]\\).\n\nWe know that \\(\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\\). This means that \\(\\cos \\left( -\\frac{\\pi}{6} \\right) = \\sqrt{1 - \\left( -\\frac{1}{2} \\right)^2} = \\sqrt{1 - \\frac{1}{4}} = \\sqrt{\\frac{3}{4}} = \\frac{\\sqrt{3}}{2}\\).\n\nTherefore, if we draw a right triangle with an angle whose sine is \\(-\\frac{1}{2}\\), the opposite side would be \\(-\\frac{1}{2}\\) (or just 1\/2 in absolute value) and the adjacent side would be \\(\\frac{\\sqrt{3}}{2}\\). The hypotenuse can be found using the Pythagorean theorem:\n\n\\[ \\text{hypotenuse} = \\sqrt{\\left( \\frac{\\sqrt{3}}{2} \\right)^2 + 1^2} = \\sqrt{\\frac{3}{4} + 1} = \\sqrt{\\frac{3}{4} + \\frac{4}{4}} = \\sqrt{\\frac{7}{4}} = \\frac{\\sqrt{7}}{2}. \\]\n\nNow, we use the definition of cosine for this angle. The cosine of an angle is the ratio of the adjacent side to the hypotenuse:\n\n\\[ \\cos \\left( -\\frac{\\pi}{6} \\right) = \\frac{\\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{7}}{2}} = \\frac{\\sqrt{3}}{\\sqrt{7}} = \\frac{\\sqrt{21}}{7}. \\]\n\nHowever, we don't need the exact values of the other trigonometric functions here because we have already identified the correct angle. Therefore, the value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[ \\boxed{-\\frac{\\pi}{6}}. \\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.9609709978
+    },
+    {
+        "sno":15,
+        "answer":"To compute \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\), we need to determine the angle \\(\\theta\\) such that \\(\\sin \\theta = -\\frac{1}{2}\\) and \\(-\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2}\\).\n\nFirst, recall the values of the sine function at key angles:\n- \\(\\sin \\left( \\frac{\\pi}{6} \\right) = \\frac{1}{2}\\)\n- \\(\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\\)\n\nSince we are looking for an angle whose sine is \\(-\\frac{1}{2}\\), we need to consider the negative value. Therefore, \\(\\theta = -\\frac{\\pi}{6}\\) satisfies this condition because:\n\n\\[\n\\sin \\left( -\\frac{\\pi}{6} \\right) = -\\frac{1}{2}\n\\]\n\nAdditionally, since our range for \\(\\theta\\) is \\(-\\frac{\\pi}{2} \\leq \\theta \\leq \\frac{\\pi}{2}\\), \\( -\\frac{\\pi}{6} \\) falls within this interval.\n\nThus, the principal value of \\(\\arcsin \\left( -\\frac{1}{2} \\right)\\) is:\n\n\\[\n\\boxed{-\\frac{\\pi}{6}}\n\\]",
+        "finalanswer":"-\\frac{\\pi}{6}",
+        "laststepreward":0.999147296
+    }
+]
